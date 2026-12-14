@@ -1,8 +1,13 @@
-# console-snow
+<h1 align="center">console-snow</h1>
 
-A cozy snowfall animation right inside your Linux terminal — like `cmatrix`, but with gentle drifting snow.
+<p align="center">
+  <img src="assets/demo.gif" alt="console-snow demo" width="100%" />
+</p>
 
-Written in pure Python 3 (`curses`, **zero external dependencies**).
+<p align="center">
+  A cozy snowfall animation right inside your Linux terminal — like <code>cmatrix</code>, but with gentle drifting snow.<br />
+  Written in pure Python 3 (<code>curses</code>, <strong>zero external dependencies</strong>).
+</p>
 
 ## Quick Start
 
