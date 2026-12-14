@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "console-snow"
+version = "0.1.0"
+description = "A cozy snowfall animation for the Linux terminal (zero dependencies)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+authors = [{ name = "KoffikUwU" }]
+keywords = ["terminal", "console", "snow", "curses", "screensaver", "cmatrix"]
+
+[project.urls]
+Homepage = "https://github.com/KoffikUwU/console-snow"
+Repository = "https://github.com/KoffikUwU/console-snow"
+
+[project.scripts]
+console-snow = "snow:main"
+
+[tool.setuptools]
+py-modules = ["snow"]
