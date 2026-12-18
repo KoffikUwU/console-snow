@@ -6,7 +6,7 @@
 
 <p align="center">
  ❄️ A cozy snowfall animation right inside your Linux terminal — like <code>cmatrix</code>, but with gentle drifting snow.<br />
-  Written in pure Python 3 (<code>curses</code>, <strong>zero external dependencies</strong>).❄️
+  Written in pure Python 3 (<code>curses</code>, <strong>zero external dependencies</strong>). ❄️
 </p>
 
 ## Quick Start
